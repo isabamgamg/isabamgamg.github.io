@@ -266,7 +266,6 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
     <figure class="thumb"><img src="img/musicgen.jpg" alt="2M2M architecture: frozen content conditioner and trainable style conditioner feed a combined token into LoRA-tuned transformer layers and a frozen Encodec decoder" loading="lazy"></figure>
     <div>
       <h3>2M2M: music style transfer from two songs, based on MusicGen</h3>
-      <p class="au"><b>이다연</b>, 이준송 (equal contribution)</p>
       <div class="tags"><span class="tag">Kyung Hee University</span><span class="tag">Mar – Jul 2024</span></div>
       <p>A music generation model that takes two ordinary audio files, one for melody and one for style, instead of MIDI files or text prompts. It keeps the pretrained MusicGen backbone frozen, adds a trainable style conditioner that tokenizes spectrograms, and merges content and style tokens by prepending or AdaIN-style statistics, with LoRA on the transformer layers.</p>
     </div>
