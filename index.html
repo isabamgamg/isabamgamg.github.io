@@ -263,7 +263,14 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
       <p>An IR stereo depth model for the RGB-IR camera of a robot vacuum, built by fine-tuning RGB foundation encoders on IR data and distilling dense disparity maps from a LoRA-adapted foundation depth model. The final model runs in real time on an NVIDIA Jetson AGX board, and a related Korean patent application has been filed.</p>
     </div>
   </article>
-
+  <article class="paper">
+    <figure class="thumb"><img src="img/deepfake.jpg" alt="Detection server re-applies deepfake models A, B and C to a caller's video frame; model C reproduces it with 99% similarity, so the caller is flagged as a deepfake" loading="lazy"></figure>
+    <div>
+      <h3>Deepfake Sniper: real-time deepfake detection for video-call platforms</h3>
+      <div class="tags"><span class="tag">Kyung Hee University</span><span class="tag">Mar – Aug 2024</span></div>
+      <p>An entry to the 16th CODE GATE Global AI Idea Lab contest. Applying the same deepfake model twice barely changes a face, so a detection server re-applies known open-source deepfake models to each caller's frame and flags the call when one of them reproduces it almost pixel for pixel. In our demo a deepfaked caller matched at 99%, against 84% for a real face.</p>
+    </div>
+  </article>
   <article class="paper">
     <figure class="thumb"><img src="img/musicgen.jpg" alt="2M2M architecture: frozen content conditioner and trainable style conditioner feed a combined token into LoRA-tuned transformer layers and a frozen Encodec decoder" loading="lazy"></figure>
     <div>
